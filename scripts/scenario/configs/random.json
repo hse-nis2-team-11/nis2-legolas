@@ -1,0 +1,9 @@
+{
+  "results_dir": "/results/random",
+  "policy": "Random",
+  "phase_timeout_seconds": 30,
+  "server_count": 3,
+  "client_count": 3,
+  "record_count": 90,
+  "seed": 42
+}

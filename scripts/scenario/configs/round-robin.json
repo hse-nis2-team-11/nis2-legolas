@@ -1,0 +1,6 @@
+{
+  "results_dir": "/results/round-robin",
+  "policy": "RoundRobinStateOp",
+  "trial_count": 3,
+  "seed": 42
+}

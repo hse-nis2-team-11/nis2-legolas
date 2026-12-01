@@ -1,0 +1,6 @@
+case	expected_status	actual_status	exit_code	detail
+intact	pass	pass	0	confirmed=1, unknown=0
+missing	violation	violation	0	missing
+changed	violation	violation	0	data_mismatch
+unknown	inconclusive	inconclusive	0	confirmed=0, unknown=1
+read-error	error	error	1	org.apache.zookeeper.KeeperException$NoAuthException: KeeperErrorCode = NoAuth for /read-error/record
