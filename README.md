@@ -31,6 +31,8 @@ bash scripts/checkpoint-1/reproduce.sh # воспроизвести сценар
 
 Из корня репозитория соберите образ и запустите серию с собственной нагрузкой и политикой `RoundRobinStateOp`:
 
+**На Linux:**
+
 ```bash
 docker build --platform linux/amd64 --network host -t nis2-legolas:scenario .
 mkdir -p results
@@ -40,6 +42,8 @@ docker run --rm --init --platform linux/amd64 --network none \
   -v "$PWD/scripts/scenario/configs/round-robin.json:/scenario.json:ro" \
   --entrypoint bash nis2-legolas:scenario scripts/scenario/run.sh --config /scenario.json
 ```
+
+**На mac:**
 
 Для Colima с отдельным профилем используйте `docker --context colima-legolas build` и `docker --context colima-legolas run`. Строка `Results:` указывает каталог серии внутри контейнера. На хосте он находится в `results/round-robin_<UTC-метка>/`.
 
