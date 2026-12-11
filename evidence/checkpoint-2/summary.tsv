@@ -1,0 +1,2 @@
+policy	trial_id	clients	granted_injections	executed_injections	requests	confirmed	unknown	verdict	write_seconds	recovery_seconds	check_seconds	total_seconds
+RoundRobinStateOp	2	3	1	1	90	89	1	pass	3.076	5.332	1.793	11.632
